@@ -49,7 +49,9 @@ const zsombor = {
 | When | Where | Role |
 | --- | --- | --- |
 | **Jul 2026 → Dec 2026** | **Amazon Web Services** — Dublin, IR | SDE Intern · DynamoDB Team |
-| **Apr 2026 → Now** | **Altix** — Amsterdam, NL | AI Engineer Intern · RAG Pipeline |
+| **Apr 2026 → Jul 2026** | **Altix** — Amsterdam, NL | AI Engineer Intern · RAG Pipeline |
+| **Dec 2024 → Apr 2026** | **Flotek Group Limited** — Wales, United Kingdom | Freelance SWE Enginner |
+| **Sept 2022 → Oct 2023** | **Redmenta** — Budapest, HU | Software Engineer |
 
 ---
 
