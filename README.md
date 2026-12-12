@@ -5,7 +5,7 @@
 <div align="center">
 
 <a href="https://github.com/ZsombiTech">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5ce1ff,50:a78bfa,100:ff6ec7&height=220&section=header&text=Zsombor%20Horvath&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20·%20TU%20Delft%20·%20Incoming%20SDE%20@%20AWS&descSize=16&descAlignY=60&descAlign=50&animation=fadeIn" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5ce1ff,50:a78bfa,100:ff6ec7&height=220&section=header&text=Zsombor%20Horvath&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20·%20TU%20Delft%20·%Ex-%20SDE%20@%20AWS&descSize=16&descAlignY=60&descAlign=50&animation=fadeIn" alt="header" />
 </a>
 
 <br/>
@@ -37,8 +37,7 @@ const zsombor = {
     gpa: "8.5 / 10 — top 10%",
     minor: "Business Minor @ TU Delft (Sept 2026)",
   },
-  currentlyShipping: ["PrSentry", "NicheLM"],
-  next: "SDE Intern @ Amazon Web Services — Dublin, Ireland 🇮🇪 (Jul 2026)"
+  currentlyShipping: ["PrSentry", "NicheLM"]
 };
 ```
 
