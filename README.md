@@ -155,7 +155,7 @@ const zsombor = {
 
 ### ✨ &nbsp; Currently
 
-- 📚 &nbsp; Year 2 CS @ TU Delft — Machine Learning, Algorithms, Networks
+- 📚 &nbsp; Year 3 CS @ TU Delft — Machine Learning, Algorithms, Networks
 - 🧠 &nbsp; Side-quest: small language models tuned for absurdly specific domains
 - ☕ &nbsp; Open to coffee chats — best reached over email
 
